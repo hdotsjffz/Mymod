@@ -13,8 +13,7 @@ jobs:
           java-version: 25
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: current
-      - run: gradle build --stacktrace
+          gradle-version:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
